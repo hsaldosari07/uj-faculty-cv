@@ -422,7 +422,7 @@
       return `<div class="item ${sec.compact ? 'compact' : ''}" data-sec="${sec.key}" data-idx="${idx}">
         <div class="item-head">
           <span class="item-n">${idx + 1}</span>
-          <span class="item-title ${title ? '' : 'ph'}">${esc(title || t('sec_' + sec.key))}</span>
+          <span dir="auto" class="item-title ${title ? '' : 'ph'}">${esc(title || t('sec_' + sec.key))}</span>
           <div class="item-actions">${actions(idx, list.length)}</div>
         </div>
         <div class="item-body"><div class="grid">${sec.fields.map((f) => fieldHTML(`${sec.key}.${idx}`, f, item)).join('')}</div></div>

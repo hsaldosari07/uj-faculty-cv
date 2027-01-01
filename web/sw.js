@@ -1,5 +1,5 @@
 /* Offline cache for the web/PWA build */
-const CACHE = 'ujcv-v1.7.0';
+const CACHE = 'ujcv-v1.7.1';
 const HELP_SHOTS = ['overview', 'm-edit', 'm-more', 'entries', 'custom', 'photo', 'gallery', 'download'];
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest',

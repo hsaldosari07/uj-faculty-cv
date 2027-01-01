@@ -657,6 +657,23 @@ const SUITE = String.raw`(async (PROFILE) => {
     check('phone: install bar shown', !bar.hidden, window.__bar.title);
   });
 
+  // Filled sections, because an empty one always fits. Measured against the real screen: innerWidth grows with a page that is too wide.
+  await step('filled sections fit', async () => {
+    const ask = window.confirm; window.confirm = () => true; $('[data-menu=sample]').click(); window.confirm = ask; await settle(300);
+    const was = document.documentElement.lang, long = 'International Collaborative Programme for Curriculum Development and Academic Accreditation';
+    for (const lang of ['ar', 'en']) {
+      $('[data-ui=' + lang + ']').click(); await settle(200); const wide = []; let filled = 0;
+      for (const k of $$('#railList .rail-item').map((b) => b.dataset.goto)) {
+        await goto(k); const f = $('#form .item input[lang=en], #form .item textarea[lang=en]'); if (f) { input(f, long); filled++; await settle(60); }
+        const p = $('.form-pane').getBoundingClientRect(), L = Math.max(0, p.left) - 1, W = Math.min(document.documentElement.clientWidth, p.right) + 1;
+        const out = $$('#form *').find((e) => { const b = e.getBoundingClientRect(); return b.width > 1 && b.height > 1 && (b.right > W || b.left < L); });
+        if (out) wide.push(k + ' (' + out.tagName.toLowerCase() + ' ' + String(out.className.baseVal ?? out.className) + ')');
+      }
+      check('layout: filled sections fit the screen (' + lang + ')', filled >= 12 && !wide.length, filled + ' filled; ' + wide.join(', '));
+    }
+    $('[data-ui=' + was + ']').click(); await goto('personal'); input($('[data-path="personal.name.en"]'), 'Sara Test'); await settle(600);   // the reload check looks for this name
+  });
+
   return R;
 })`;
 
