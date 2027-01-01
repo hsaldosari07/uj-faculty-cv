@@ -1,0 +1,34 @@
+UJ Faculty CV Builder
+Copyright (c) 2026 Husam Saad Al-Dosari. All rights reserved.
+
+This source code is published so that it can be viewed. It is not open source.
+
+1. You may read the code and its documentation on GitHub.
+
+2. Without prior written permission from the copyright holder, you may not
+   run, use, copy, modify, merge, host, publish, distribute, sublicense or sell
+   this software or any part of it, in original or modified form, or create
+   works based on it.
+
+3. Nothing in this repository grants a licence, whether express or implied,
+   beyond section 1. Rights that GitHub's Terms of Service give to GitHub users,
+   such as viewing and forking a public repository on GitHub, are not affected.
+
+4. The software is provided "as is", without warranty of any kind. The copyright
+   holder is not liable for any claim or damage arising from it.
+
+5. This licence does not cover material that belongs to others:
+   - jsPDF, html2canvas and the Cairo typeface remain under their own licences,
+     found in web/vendor/licenses.
+   - The name and logo of the University of Jeddah belong to the university.
+
+To request permission: https://www.linkedin.com/in/husam-al-dosari-950721383/
+
+------------------------------------------------------------------------------
+
+حقوق النشر (c) 2026 حسام سعد الدوسري. جميع الحقوق محفوظة.
+
+هذا الكود منشور للاطلاع فقط، وليس مفتوح المصدر. لا يجوز تشغيله أو استخدامه أو
+نسخه أو تعديله أو استضافته أو نشره أو توزيعه أو بيعه، كليًا أو جزئيًا، إلا بإذن
+كتابي مسبق من صاحب الحقوق. لا يشمل ذلك ما يملكه غيره من مكتبات وخطوط، ولا اسم
+جامعة جدة وشعارها.

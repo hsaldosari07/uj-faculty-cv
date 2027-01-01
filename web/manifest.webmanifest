@@ -1,0 +1,16 @@
+{
+  "name": "منشئ السيرة الذاتية – جامعة جدة",
+  "short_name": "UJ CV",
+  "description": "Faculty CV builder – University of Jeddah",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f6",
+  "theme_color": "#004F6E",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

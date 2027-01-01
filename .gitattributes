@@ -1,0 +1,5 @@
+* text=auto
+*.min.js -text linguist-vendored
+web/vendor/** linguist-vendored
+web/js/assets.js linguist-generated
+web/css/fonts.css linguist-generated
